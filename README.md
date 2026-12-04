@@ -9,7 +9,7 @@ This interface allows users to access NCAR data directly from MATLAB.  Quantitat
 ## System Requirements
 
 - MATLAB R2022a or later
-- Web services credentials supplied by NCAR: https://rda.ucar.edu/
+- Web services credentials supplied by NCAR: https://gdex.ucar.edu/
 - User are responsible for complying with any terms governing their use of the National Center for Atmospheric Research Data.
 
 ## Features
