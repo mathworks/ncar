@@ -71,7 +71,7 @@ checkStatus = status(n,requestid);
 ```
 
 ### Download requested data.
-#### Note that there is no API method to programmatically download the data.  Users can login to the NCAR site, https://rda.ucar.edu/, to access their data requests. From the website, choose User Dashboard and select the Show Requests option to access the requested data.
+#### Note that there is no API method to programmatically download the data.  Users can login to the NCAR site, https://gdex.ucar.edu/, to access their data requests. From the website, choose User Dashboard and select the Show Requests option to access the requested data.
 
 ### Delete requested data.
 ```MATLAB
